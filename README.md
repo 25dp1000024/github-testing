@@ -18,3 +18,6 @@ git pull origin main
 git switch feature/your-branch
 git rebase main     
 ```
+
+### Test Performed
+- Added account B as collaborator in Account A
