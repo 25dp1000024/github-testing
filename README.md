@@ -9,3 +9,8 @@ Direct Commit to Main branch updates the code directly and no PR's created.
 ### DO's
 - Update setting to Create ruleset for protecting main branch.
 - Always create feature branches from other account, update code, commit changes, push it repo & create PR
+- To get latest code switch to main branch and perform
+
+```
+git pull origin main
+```
