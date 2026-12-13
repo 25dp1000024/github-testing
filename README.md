@@ -28,3 +28,13 @@ git rebase main
 ```
 github checkout -b feature/branch-name
 ```
+
+- To delete remote branch
+```
+git push origin --delete feature/update-docs
+```
+
+- To delete local branch
+```
+git branch -D feature/update-docs
+```
