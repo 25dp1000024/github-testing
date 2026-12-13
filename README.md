@@ -24,3 +24,4 @@ git rebase main
 - Added account B as collaborator in Account A
 
 ### Forking
+- Helpful for non-collaboraters and open source contributors
