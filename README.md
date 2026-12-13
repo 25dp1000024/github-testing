@@ -7,4 +7,5 @@ To play with creating branches, PR's and other stuffs
 Direct Commit to Main branch updates the code directly and no PR's created.
 
 ### DO's
-Update setting to Create ruleset for protecting main branch.
+- Update setting to Create ruleset for protecting main branch.
+- Always create feature branches from other account, update code, commit changes, push it repo & create PR
